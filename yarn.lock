@@ -673,12 +673,12 @@
     css-tree "^3.0.0"
 
 "@chromatic-com/storybook@^5.0.1":
-  version "5.3.1"
-  resolved "https://registry.yarnpkg.com/@chromatic-com/storybook/-/storybook-5.3.1.tgz#6123fbe67bf5e42b5810705d0b578cc17db71bae"
-  integrity sha512-eUcbR9CddVmKAnjOiBCOz5rNdT096jiXIjR+qaWbUuTlgRdpc9yjTrk4/hiPAAykZrPYVNJN11p6rJgW9KNpKg==
+  version "5.6.1"
+  resolved "https://registry.yarnpkg.com/@chromatic-com/storybook/-/storybook-5.6.1.tgz#82070b72f090dc21e9d9f36ed57ce380889e72a3"
+  integrity sha512-5MspKOlhebkAqpPLdqGm9SdOeg0icyv96mVq8CtjpqCqKmVV5o+WTxidcSyXcgN6UKSxYqEF2V8fDy9mUu1F7A==
   dependencies:
     "@neoconfetti/react" "^1.0.0"
-    chromatic "^18.0.1"
+    chromatic "^18.12.1"
     jsonfile "^6.1.0"
     strip-ansi "^7.1.0"
 
@@ -4823,10 +4823,10 @@ chokidar@4.0.3, chokidar@^4.0.1, chokidar@^4.0.3:
   dependencies:
     readdirp "^4.0.1"
 
-chromatic@^18.0.1:
-  version "18.7.2"
-  resolved "https://registry.yarnpkg.com/chromatic/-/chromatic-18.7.2.tgz#43c633198abe856103ee0cf64248ae77f7fffba4"
-  integrity sha512-e6YsVD1c97hF2Fz/IxmHiLSK6Di8PV6edc6lKql20Wp5ZUWxluBXC8ZHKgpqJMr6u3vhn708BqOEnZntOgiTOA==
+chromatic@^18.12.1:
+  version "18.18.1"
+  resolved "https://registry.yarnpkg.com/chromatic/-/chromatic-18.18.1.tgz#21e83359e75774ce2afd7a6ec10b025a318b7483"
+  integrity sha512-9ZWOFZS9+09ZRRVPJjUZMYczK8ca+XZQgPqmE9vGSteg1O4nGmrYM3GAw5KrLYEqR3dYvG0UjdbNL7p8Xma61Q==
   dependencies:
     semver "^7.3.5"
 
